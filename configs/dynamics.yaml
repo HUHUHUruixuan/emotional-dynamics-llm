@@ -1,0 +1,8 @@
+alpha: 0.4
+beta: 0.2
+decay: 0.1
+rho: 0.85
+sigma_base: 0.03
+gamma: 0.8
+clip_epsilon: 1.0e-6
+seed: 42

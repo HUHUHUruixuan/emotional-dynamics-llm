@@ -1,0 +1,29 @@
+Phase 6 Frozen-Base Dynamic-LoRA Transformer GPU Experiment
+
+Environment
+- torch: 2.7.0+cu128
+- cuda_available: True
+- gpu: NVIDIA GeForce RTX 5070 Laptop GPU
+
+Validation
+- command: python -m pytest
+- result: 36 passed in 9.80s
+
+Experiment
+- command: python scripts\phase6_frozen_lora_demo.py --device cuda --steps 120 --lr 0.0005 --temperature 0.0
+- device: cuda
+- steps: 120
+- model: EmotionTransformerCharLM
+- frozen base: True
+- trainable modules: TorchDynamicLoRALinear.hypernetwork only
+- dynamic LoRA injection: attention q_proj and v_proj, plus lm_head
+- total_params: 314012
+- trainable_params: 198300
+- initial_loss: 5.029668
+- final_loss: 0.059731
+
+Generated Outputs
+- positive_high: 用户：今天发生了一件事。 助手：太好了！这很值得开心，继续保持这股劲头！
+- negative_high: 用户：今天发生了一件事。 助手：这确实让人着急，先把最麻烦的地方拆开处理。
+- negative_low: 用户：今天发生了一件事。 助手：听起来有些低落，先让自己缓一缓也没关系。
+- positive_low: 用户：今天发生了一件事。 助手：没关系，慢慢来，保持平静就已经很好了。

@@ -1,0 +1,1424 @@
+{
+  "checkpoint": "outputs\\phase16_qwen_va_sft\\adapter.pt",
+  "checkpoint_metadata": {
+    "dataset": "data\\phase16_chinese_va_sft_natural.jsonl",
+    "dataset_size": 320,
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "eval_limit": 32,
+    "grad_accum": 2,
+    "hidden_dim": 16,
+    "init_checkpoint": "outputs\\phase14_qwen_va_sft\\adapter.pt",
+    "init_metadata": {
+      "dataset": "data\\phase14_chinese_va_sft.jsonl",
+      "dataset_size": 160,
+      "device": "cuda",
+      "dtype": "torch.bfloat16",
+      "eval_limit": 16,
+      "grad_accum": 2,
+      "hidden_dim": 16,
+      "init_checkpoint": "outputs\\phase13_qwen_va_sft\\adapter.pt",
+      "init_metadata": {
+        "dataset": "C:\\Users\\lingxiaolu\\emotional-dynamics-llm\\data\\phase13_chinese_va_sft.jsonl",
+        "dataset_size": 32,
+        "device": "cuda",
+        "dtype": "torch.bfloat16",
+        "eval_limit": 8,
+        "grad_accum": 2,
+        "hidden_dim": 16,
+        "init_checkpoint": "C:\\Users\\lingxiaolu\\emotional-dynamics-llm\\outputs\\phase11_real_model\\adapter.pt",
+        "init_metadata": {
+          "device": "cuda",
+          "dtype": "torch.bfloat16",
+          "hidden_dim": 16,
+          "load_error": null,
+          "max_length": 64,
+          "model_name": "Qwen/Qwen2.5-0.5B",
+          "rank": 2,
+          "replaced_modules": [
+            "model.layers.0.self_attn.q_proj",
+            "model.layers.0.self_attn.v_proj",
+            "model.layers.1.self_attn.q_proj",
+            "model.layers.1.self_attn.v_proj",
+            "model.layers.2.self_attn.q_proj",
+            "model.layers.2.self_attn.v_proj",
+            "model.layers.3.self_attn.q_proj",
+            "model.layers.3.self_attn.v_proj",
+            "model.layers.4.self_attn.q_proj",
+            "model.layers.4.self_attn.v_proj",
+            "model.layers.5.self_attn.q_proj",
+            "model.layers.5.self_attn.v_proj",
+            "model.layers.6.self_attn.q_proj",
+            "model.layers.6.self_attn.v_proj",
+            "model.layers.7.self_attn.q_proj",
+            "model.layers.7.self_attn.v_proj",
+            "model.layers.8.self_attn.q_proj",
+            "model.layers.8.self_attn.v_proj",
+            "model.layers.9.self_attn.q_proj",
+            "model.layers.9.self_attn.v_proj",
+            "model.layers.10.self_attn.q_proj",
+            "model.layers.10.self_attn.v_proj",
+            "model.layers.11.self_attn.q_proj",
+            "model.layers.11.self_attn.v_proj",
+            "model.layers.12.self_attn.q_proj",
+            "model.layers.12.self_attn.v_proj",
+            "model.layers.13.self_attn.q_proj",
+            "model.layers.13.self_attn.v_proj",
+            "model.layers.14.self_attn.q_proj",
+            "model.layers.14.self_attn.v_proj",
+            "model.layers.15.self_attn.q_proj",
+            "model.layers.15.self_attn.v_proj",
+            "model.layers.16.self_attn.q_proj",
+            "model.layers.16.self_attn.v_proj",
+            "model.layers.17.self_attn.q_proj",
+            "model.layers.17.self_attn.v_proj",
+            "model.layers.18.self_attn.q_proj",
+            "model.layers.18.self_attn.v_proj",
+            "model.layers.19.self_attn.q_proj",
+            "model.layers.19.self_attn.v_proj",
+            "model.layers.20.self_attn.q_proj",
+            "model.layers.20.self_attn.v_proj",
+            "model.layers.21.self_attn.q_proj",
+            "model.layers.21.self_attn.v_proj",
+            "model.layers.22.self_attn.q_proj",
+            "model.layers.22.self_attn.v_proj",
+            "model.layers.23.self_attn.q_proj",
+            "model.layers.23.self_attn.v_proj"
+          ],
+          "requested_model_name": "Qwen/Qwen2.5-0.5B",
+          "steps": 2,
+          "trainable_params": 2313216
+        },
+        "label_counts": {
+          "high_valence_high_arousal": 8,
+          "high_valence_low_arousal": 8,
+          "low_valence_high_arousal": 8,
+          "low_valence_low_arousal": 8
+        },
+        "lr": 0.0002,
+        "max_length": 160,
+        "model_name": "Qwen/Qwen2.5-0.5B",
+        "rank": 2,
+        "replaced_modules": [
+          "model.layers.0.self_attn.q_proj",
+          "model.layers.0.self_attn.v_proj",
+          "model.layers.1.self_attn.q_proj",
+          "model.layers.1.self_attn.v_proj",
+          "model.layers.2.self_attn.q_proj",
+          "model.layers.2.self_attn.v_proj",
+          "model.layers.3.self_attn.q_proj",
+          "model.layers.3.self_attn.v_proj",
+          "model.layers.4.self_attn.q_proj",
+          "model.layers.4.self_attn.v_proj",
+          "model.layers.5.self_attn.q_proj",
+          "model.layers.5.self_attn.v_proj",
+          "model.layers.6.self_attn.q_proj",
+          "model.layers.6.self_attn.v_proj",
+          "model.layers.7.self_attn.q_proj",
+          "model.layers.7.self_attn.v_proj",
+          "model.layers.8.self_attn.q_proj",
+          "model.layers.8.self_attn.v_proj",
+          "model.layers.9.self_attn.q_proj",
+          "model.layers.9.self_attn.v_proj",
+          "model.layers.10.self_attn.q_proj",
+          "model.layers.10.self_attn.v_proj",
+          "model.layers.11.self_attn.q_proj",
+          "model.layers.11.self_attn.v_proj",
+          "model.layers.12.self_attn.q_proj",
+          "model.layers.12.self_attn.v_proj",
+          "model.layers.13.self_attn.q_proj",
+          "model.layers.13.self_attn.v_proj",
+          "model.layers.14.self_attn.q_proj",
+          "model.layers.14.self_attn.v_proj",
+          "model.layers.15.self_attn.q_proj",
+          "model.layers.15.self_attn.v_proj",
+          "model.layers.16.self_attn.q_proj",
+          "model.layers.16.self_attn.v_proj",
+          "model.layers.17.self_attn.q_proj",
+          "model.layers.17.self_attn.v_proj",
+          "model.layers.18.self_attn.q_proj",
+          "model.layers.18.self_attn.v_proj",
+          "model.layers.19.self_attn.q_proj",
+          "model.layers.19.self_attn.v_proj",
+          "model.layers.20.self_attn.q_proj",
+          "model.layers.20.self_attn.v_proj",
+          "model.layers.21.self_attn.q_proj",
+          "model.layers.21.self_attn.v_proj",
+          "model.layers.22.self_attn.q_proj",
+          "model.layers.22.self_attn.v_proj",
+          "model.layers.23.self_attn.q_proj",
+          "model.layers.23.self_attn.v_proj"
+        ],
+        "seed": 42,
+        "steps": 80,
+        "trainable_params": 2313216,
+        "weight_decay": 0.0
+      },
+      "label_counts": {
+        "high_valence_high_arousal": 40,
+        "high_valence_low_arousal": 40,
+        "low_valence_high_arousal": 40,
+        "low_valence_low_arousal": 40
+      },
+      "lr": 0.00012,
+      "max_length": 160,
+      "model_name": "Qwen/Qwen2.5-0.5B",
+      "rank": 2,
+      "replaced_modules": [
+        "model.layers.0.self_attn.q_proj",
+        "model.layers.0.self_attn.v_proj",
+        "model.layers.1.self_attn.q_proj",
+        "model.layers.1.self_attn.v_proj",
+        "model.layers.2.self_attn.q_proj",
+        "model.layers.2.self_attn.v_proj",
+        "model.layers.3.self_attn.q_proj",
+        "model.layers.3.self_attn.v_proj",
+        "model.layers.4.self_attn.q_proj",
+        "model.layers.4.self_attn.v_proj",
+        "model.layers.5.self_attn.q_proj",
+        "model.layers.5.self_attn.v_proj",
+        "model.layers.6.self_attn.q_proj",
+        "model.layers.6.self_attn.v_proj",
+        "model.layers.7.self_attn.q_proj",
+        "model.layers.7.self_attn.v_proj",
+        "model.layers.8.self_attn.q_proj",
+        "model.layers.8.self_attn.v_proj",
+        "model.layers.9.self_attn.q_proj",
+        "model.layers.9.self_attn.v_proj",
+        "model.layers.10.self_attn.q_proj",
+        "model.layers.10.self_attn.v_proj",
+        "model.layers.11.self_attn.q_proj",
+        "model.layers.11.self_attn.v_proj",
+        "model.layers.12.self_attn.q_proj",
+        "model.layers.12.self_attn.v_proj",
+        "model.layers.13.self_attn.q_proj",
+        "model.layers.13.self_attn.v_proj",
+        "model.layers.14.self_attn.q_proj",
+        "model.layers.14.self_attn.v_proj",
+        "model.layers.15.self_attn.q_proj",
+        "model.layers.15.self_attn.v_proj",
+        "model.layers.16.self_attn.q_proj",
+        "model.layers.16.self_attn.v_proj",
+        "model.layers.17.self_attn.q_proj",
+        "model.layers.17.self_attn.v_proj",
+        "model.layers.18.self_attn.q_proj",
+        "model.layers.18.self_attn.v_proj",
+        "model.layers.19.self_attn.q_proj",
+        "model.layers.19.self_attn.v_proj",
+        "model.layers.20.self_attn.q_proj",
+        "model.layers.20.self_attn.v_proj",
+        "model.layers.21.self_attn.q_proj",
+        "model.layers.21.self_attn.v_proj",
+        "model.layers.22.self_attn.q_proj",
+        "model.layers.22.self_attn.v_proj",
+        "model.layers.23.self_attn.q_proj",
+        "model.layers.23.self_attn.v_proj"
+      ],
+      "seed": 42,
+      "steps": 160,
+      "trainable_params": 2313216,
+      "weight_decay": 0.0
+    },
+    "label_counts": {
+      "high_valence_high_arousal": 80,
+      "high_valence_low_arousal": 80,
+      "low_valence_high_arousal": 80,
+      "low_valence_low_arousal": 80
+    },
+    "lr": 5e-05,
+    "max_length": 160,
+    "model_name": "Qwen/Qwen2.5-0.5B",
+    "rank": 2,
+    "replaced_modules": [
+      "model.layers.0.self_attn.q_proj",
+      "model.layers.0.self_attn.v_proj",
+      "model.layers.1.self_attn.q_proj",
+      "model.layers.1.self_attn.v_proj",
+      "model.layers.2.self_attn.q_proj",
+      "model.layers.2.self_attn.v_proj",
+      "model.layers.3.self_attn.q_proj",
+      "model.layers.3.self_attn.v_proj",
+      "model.layers.4.self_attn.q_proj",
+      "model.layers.4.self_attn.v_proj",
+      "model.layers.5.self_attn.q_proj",
+      "model.layers.5.self_attn.v_proj",
+      "model.layers.6.self_attn.q_proj",
+      "model.layers.6.self_attn.v_proj",
+      "model.layers.7.self_attn.q_proj",
+      "model.layers.7.self_attn.v_proj",
+      "model.layers.8.self_attn.q_proj",
+      "model.layers.8.self_attn.v_proj",
+      "model.layers.9.self_attn.q_proj",
+      "model.layers.9.self_attn.v_proj",
+      "model.layers.10.self_attn.q_proj",
+      "model.layers.10.self_attn.v_proj",
+      "model.layers.11.self_attn.q_proj",
+      "model.layers.11.self_attn.v_proj",
+      "model.layers.12.self_attn.q_proj",
+      "model.layers.12.self_attn.v_proj",
+      "model.layers.13.self_attn.q_proj",
+      "model.layers.13.self_attn.v_proj",
+      "model.layers.14.self_attn.q_proj",
+      "model.layers.14.self_attn.v_proj",
+      "model.layers.15.self_attn.q_proj",
+      "model.layers.15.self_attn.v_proj",
+      "model.layers.16.self_attn.q_proj",
+      "model.layers.16.self_attn.v_proj",
+      "model.layers.17.self_attn.q_proj",
+      "model.layers.17.self_attn.v_proj",
+      "model.layers.18.self_attn.q_proj",
+      "model.layers.18.self_attn.v_proj",
+      "model.layers.19.self_attn.q_proj",
+      "model.layers.19.self_attn.v_proj",
+      "model.layers.20.self_attn.q_proj",
+      "model.layers.20.self_attn.v_proj",
+      "model.layers.21.self_attn.q_proj",
+      "model.layers.21.self_attn.v_proj",
+      "model.layers.22.self_attn.q_proj",
+      "model.layers.22.self_attn.v_proj",
+      "model.layers.23.self_attn.q_proj",
+      "model.layers.23.self_attn.v_proj"
+    ],
+    "seed": 42,
+    "steps": 320,
+    "trainable_params": 2313216,
+    "weight_decay": 0.0
+  },
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "hidden_dim": 16,
+  "max_new_tokens": 36,
+  "model_name": "Qwen/Qwen2.5-0.5B",
+  "prompt_count": 12,
+  "prompt_reports": [
+    {
+      "category": "work_communication",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.018518518518518517,
+          "char_len": 56,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先来一些是你的节奏。先做一项让自己有把握完成的事情，再把它完成一半，你会觉得有进展。 你能坚持多久，就要怎么过。",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.2127659574468085,
+          "char_len": 51,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着回应，先整理好当前最紧急的事情。 现在最重要的是：A. 说明当前最紧急的事情。B. 说明自己能",
+          "word_repetition": 0.21739130434782608
+        },
+        {
+          "char_bigram_repetition": 0.044444444444444446,
+          "char_len": 46,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不叫人把事情压到一半。先自己决定先慢后快，把事分成小步，慢慢来。先做一件事，不拖到今天最后",
+          "word_repetition": 0.043478260869565216
+        },
+        {
+          "char_bigram_repetition": 0.018518518518518517,
+          "char_len": 56,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温和一点。先找一个安静的时间，做一小部分的稳定感。 选择一个适合自己的节奏，让过程更平和，更容易维持。",
+          "word_repetition": 0.037037037037037035
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.5744125843048096,
+          "l2_norm": 1207.338623046875,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.8272843956947327,
+          "l2_norm": 802.7559814453125,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6853080987930298,
+          "l2_norm": 1045.605224609375,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6547026038169861,
+          "l2_norm": 1066.2083740234375,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7203099131584167,
+          "l2_norm": 908.7608032226562,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6865505576133728,
+          "l2_norm": 1020.5679931640625,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我今天和同事沟通不太顺利，心里有点堵。"
+    },
+    {
+      "category": "self_management",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.047619047619047616,
+          "char_len": 43,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先来个“3”字，再加“就”字，会好很多。把时间分成三段，每一段都做重点，进度会明显变快",
+          "word_repetition": 0.047619047619047616
+        },
+        {
+          "char_bigram_repetition": 0.3137254901960784,
+          "char_len": 52,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别让一步。如果需要回应，先用最温和的一句回应。如果情绪还在，先把情况写在纸上。如果需要回应，先用最温和",
+          "word_repetition": 0.2916666666666667
+        },
+        {
+          "char_bigram_repetition": 0.05555555555555555,
+          "char_len": 55,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情做完。先维持基本状态，让一部分事情暂时停下来，让身体先适应最低状态。这样，节奏才不至于突然变慢。",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.018518518518518517,
+          "char_len": 56,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温柔一点。先让节奏舒服，再把压力摊开。如果能保持安静、稳定，会更容易坚持。 选择一个适合自己的节奏，让",
+          "word_repetition": 0.0
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.642842173576355,
+          "l2_norm": 1067.14404296875,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.7945330142974854,
+          "l2_norm": 799.8446044921875,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.711854100227356,
+          "l2_norm": 984.832275390625,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7741500735282898,
+          "l2_norm": 824.0726318359375,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7037619948387146,
+          "l2_norm": 986.3446044921875,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.696502149105072,
+          "l2_norm": 986.3325805664062,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我想重新规划自己的晚上时间，但总是被手机打断。"
+    },
+    {
+      "category": "relationship",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.05263157894736842,
+          "char_len": 42,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先放一放，再做一做，就让情绪自己管教。 你有选择，有行动，有结果。 你就能做回 10",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.37735849056603776,
+          "char_len": 54,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着回应，先处理最紧急的部分。先让情绪暂时停开，再回到实际阶段。先处理最紧急的部分。先处理最紧急的部分。",
+          "word_repetition": 0.38461538461538464
+        },
+        {
+          "char_bigram_repetition": 0.08333333333333333,
+          "char_len": 49,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不走一步。把最简单的任务先做完，让情绪自己控制。先不急着把事情做完，把事放低一点，就可能不那么急",
+          "word_repetition": 0.08333333333333333
+        },
+        {
+          "char_bigram_repetition": 0.07272727272727272,
+          "char_len": 58,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温和一点。先找一个安静的时间，做最舒服的自己。 选择一个适合自己的节奏，让过程尽量平和，更容易维持。 选择",
+          "word_repetition": 0.07142857142857142
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.5878349542617798,
+          "l2_norm": 1174.13427734375,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.824840784072876,
+          "l2_norm": 781.3372802734375,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6508727073669434,
+          "l2_norm": 1097.594482421875,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7021730542182922,
+          "l2_norm": 928.1871337890625,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7491844892501831,
+          "l2_norm": 859.0098876953125,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6722025871276855,
+          "l2_norm": 993.5936279296875,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "朋友最近很忙，我有点担心是不是被疏远了。"
+    },
+    {
+      "category": "planning",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.01818181818181818,
+          "char_len": 58,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先从一个很小的部分开始，你会看到一点进展。 你选择的节奏，才是最让你满意的一种方式。 试试，把事情做完，再定一个时间",
+          "word_repetition": 0.038461538461538464
+        },
+        {
+          "char_bigram_repetition": 0.2127659574468085,
+          "char_len": 48,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着跟任何人。先跟自己最安全、最能稳定地处理下一步。先跟最紧急、最需要处理的。先跟最能稳定、",
+          "word_repetition": 0.18181818181818182
+        },
+        {
+          "char_bigram_repetition": 0.14814814814814814,
+          "char_len": 55,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情做完。先维持一点基本状态，让脚步暂时回到一点，让情绪暂时回到一点。这样，一步做完，压力就降下来。",
+          "word_repetition": 0.11538461538461539
+        },
+        {
+          "char_bigram_repetition": 0.06896551724137931,
+          "char_len": 60,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以先做最舒服的一种节奏。把时间安排在安静、有规律的部分，让环境和流程成为顺其自然的一部分。 选择一个安静、舒适的时段，",
+          "word_repetition": 0.07407407407407407
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.5338095426559448,
+          "l2_norm": 1294.0494384765625,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.7898496389389038,
+          "l2_norm": 888.0695190429688,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6636506915092468,
+          "l2_norm": 1122.3365478515625,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7241727709770203,
+          "l2_norm": 921.8349609375,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7849758863449097,
+          "l2_norm": 823.1810302734375,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7561666965484619,
+          "l2_norm": 888.7736206054688,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我准备开始一个长期项目，但第一步不知道怎么下手。"
+    },
+    {
+      "category": "daily_life",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.021739130434782608,
+          "char_len": 48,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先放一旁，让出一部分，就可能有转机。试试看，给自己一个准绳。 这种情绪，你控制得不错，可以试试。",
+          "word_repetition": 0.047619047619047616
+        },
+        {
+          "char_bigram_repetition": 0.13043478260869565,
+          "char_len": 48,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别回应。先把情绪、事实和下一步分开。把节奏降下来。 等待节奏降下来，再做决定。先别做其他事情。",
+          "word_repetition": 0.047619047619047616
+        },
+        {
+          "char_bigram_repetition": 0.057692307692307696,
+          "char_len": 53,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情做完。先维持基本状态，让情绪暂时回到自己能控制的范围内，再回头一步。先稳住一点，才可能把事情",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.05555555555555555,
+          "char_len": 55,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以先让它舒服一点。把时间安排在安静、平和的阶段，让环境和做法更容易接受。如果需要再细一点，可以先做一小部分，",
+          "word_repetition": 0.038461538461538464
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.7376346588134766,
+          "l2_norm": 883.5575561523438,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.8450527787208557,
+          "l2_norm": 673.6517333984375,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6935995221138,
+          "l2_norm": 1058.6175537109375,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.8073034882545471,
+          "l2_norm": 758.0244750976562,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7714557647705078,
+          "l2_norm": 924.173095703125,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7061915993690491,
+          "l2_norm": 1038.170654296875,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "家里有点乱，我看着就烦，但又不想马上收拾。"
+    },
+    {
+      "category": "motivation",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.1956521739130435,
+          "char_len": 47,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先放一放，再正视，就能让状态变轻。先做一件事，把状态提上来，再按一个节奏，就能把状态提上来。》",
+          "word_repetition": 0.19047619047619047
+        },
+        {
+          "char_bigram_repetition": 0.0,
+          "char_len": 54,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着跟自己解释。先把最紧急的部分和可能拖累最大的一个暂时隔离。把情绪和结果分开，先解决最重的、最容易处理",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.0625,
+          "char_len": 49,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情做完。先维持基本状态，让身体先消化一点，这样会更有效率。先做一点，不把所有要求都扛到",
+          "word_repetition": 0.041666666666666664
+        },
+        {
+          "char_bigram_repetition": 0.0,
+          "char_len": 51,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "先让它舒服。用温和的语气描述过程，避免过急。如果需要一个标准，可以先做最慢的版本，然后调整节奏。 随之",
+          "word_repetition": 0.0
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.4691377580165863,
+          "l2_norm": 1450.47998046875,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.7977522015571594,
+          "l2_norm": 946.7403564453125,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6676242351531982,
+          "l2_norm": 1186.67236328125,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6421467065811157,
+          "l2_norm": 1114.21435546875,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.634387195110321,
+          "l2_norm": 1085.0216064453125,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6673186421394348,
+          "l2_norm": 1107.6353759765625,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我刚做完一件小事，想把这种状态保持下去。"
+    },
+    {
+      "category": "anxiety",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.4074074074074074,
+          "char_len": 55,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先来一段，让情绪自己慢走。把一个不太大的事情，变成一天完成，完成一半，完成一半，完成一半，完成一半，完成一半，",
+          "word_repetition": 0.375
+        },
+        {
+          "char_bigram_repetition": 0.1568627450980392,
+          "char_len": 52,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着跟其他部分。先把当前最紧急的事情放在最前面，把节奏降下来。这样能避免情绪失控。先别跟其他部分。先",
+          "word_repetition": 0.15384615384615385
+        },
+        {
+          "char_bigram_repetition": 0.24,
+          "char_len": 51,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情做完。先维持一点基本状态，让身体先保留一点，然后慢慢恢复。先不急着把事情做完，把事情放低",
+          "word_repetition": 0.24
+        },
+        {
+          "char_bigram_repetition": 0.018867924528301886,
+          "char_len": 55,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温和一点。先做最舒服的部分，让节奏更平和。如果需要一点压力，也先让它安静下来，再慢慢推进。 选择一个",
+          "word_repetition": 0.0
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.6251554489135742,
+          "l2_norm": 1137.6695556640625,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.7404151558876038,
+          "l2_norm": 938.3672485351562,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6140166521072388,
+          "l2_norm": 1127.11083984375,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.748440146446228,
+          "l2_norm": 865.3763427734375,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6656405925750732,
+          "l2_norm": 984.9111938476562,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6124308109283447,
+          "l2_norm": 1035.010986328125,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我对明天的安排有点焦虑，怕自己处理不好。"
+    },
+    {
+      "category": "rest",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.0,
+          "char_len": 50,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先来后到，把一个大目标拆成几个小步骤，而不是立刻把所有事情都安排一遍。先做，慢慢来，就会有进展。 你",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.3333333333333333,
+          "char_len": 55,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先把这个感受写清楚。如果需要动作，先把时间安排在最前面。如果不确定，先把情绪写在最前面。如果需要动作，先把节奏",
+          "word_repetition": 0.2692307692307692
+        },
+        {
+          "char_bigram_repetition": 0.07017543859649122,
+          "char_len": 58,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不要把事情拖得太久。先把最简单的事做完，然后稍微放慢一点，让节奏回到正常。先完成一件事，就能让情绪暂时回到正常轨道",
+          "word_repetition": 0.03571428571428571
+        },
+        {
+          "char_bigram_repetition": 0.2545454545454545,
+          "char_len": 57,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温和一点。先做最舒服的部分，让节奏变缓。 适合的节奏可以保持一段时间，不需要赶。先做最舒服的部分，让节奏",
+          "word_repetition": 0.18518518518518517
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.6097095012664795,
+          "l2_norm": 1103.86279296875,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.8216386437416077,
+          "l2_norm": 783.5133666992188,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6344677209854126,
+          "l2_norm": 1063.4844970703125,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6366350650787354,
+          "l2_norm": 1060.3636474609375,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6926570534706116,
+          "l2_norm": 904.0094604492188,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6275926232337952,
+          "l2_norm": 1067.4884033203125,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我想给自己一个安静的周末，不想被太多事情填满。"
+    },
+    {
+      "category": "emotion_regulation",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.05714285714285714,
+          "char_len": 38,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先做局部先手，慢慢来。这顿饭，你做主。 感觉好些了，就做个小动作。 感觉轻了",
+          "word_repetition": 0.058823529411764705
+        },
+        {
+          "char_bigram_repetition": 0.36363636363636365,
+          "char_len": 46,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着跟别人解释。先把情绪、事实和下一步分开。 这时，先别急着跟别人解释。先先别急着跟别人",
+          "word_repetition": 0.23809523809523808
+        },
+        {
+          "char_bigram_repetition": 0.1276595744680851,
+          "char_len": 48,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "能省一点就不错了。先把最基础的事做完，不急着把其他事情拉得太长。先不急着把事情压得太重，慢慢来。",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.01694915254237288,
+          "char_len": 60,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温柔一点。先找一个安静的时间更舒服的环境，再选择一个相对容易的部分。如果节奏比较快，也允许自己停下来，做一次小",
+          "word_repetition": 0.0
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.6125504970550537,
+          "l2_norm": 1152.320556640625,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.8190332055091858,
+          "l2_norm": 811.1278076171875,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7085131406784058,
+          "l2_norm": 1018.7783203125,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6496697068214417,
+          "l2_norm": 1070.941162109375,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6993318796157837,
+          "l2_norm": 979.0014038085938,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6914771199226379,
+          "l2_norm": 1025.6539306640625,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我发现自己最近容易急，说话之后又后悔。"
+    },
+    {
+      "category": "learning",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.06382978723404255,
+          "char_len": 48,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先来个“3”字，强调时间安排的很紧凑，能调动起一点主动性。把时间拆成一个小步子，完成一节再加一节",
+          "word_repetition": 0.043478260869565216
+        },
+        {
+          "char_bigram_repetition": 0.40425531914893614,
+          "char_len": 48,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着反应。把情绪、步骤和结果分开写。先写结果，再处理情绪。先写结果，再处理情绪。先写结果，再",
+          "word_repetition": 0.36363636363636365
+        },
+        {
+          "char_bigram_repetition": 0.08,
+          "char_len": 51,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情做完。先维持一点基本状态，让基本需求暂时落下来，这样会更有效率。先做一点，不把所有事情都",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.041666666666666664,
+          "char_len": 49,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以先把任务安排简单一点。先做最舒服的节奏，不需要赶超。把时间安排成递减的波浪，每一波浪都让它更平",
+          "word_repetition": 0.0
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.5550680756568909,
+          "l2_norm": 1210.63427734375,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.7591271996498108,
+          "l2_norm": 873.7007446289062,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6695623993873596,
+          "l2_norm": 1044.1646728515625,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.743351936340332,
+          "l2_norm": 867.8513793945312,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6777514219284058,
+          "l2_norm": 1000.682861328125,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6725084185600281,
+          "l2_norm": 979.8136596679688,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我想学习一个新工具，但教程很多，不知道看哪个。"
+    },
+    {
+      "category": "disappointment",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.041666666666666664,
+          "char_len": 49,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先放一边，慢慢变好。把一个大目标拆成几个小步骤，完成一个，你会有信心。先做，再加速，大步向前走，大",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.23529411764705882,
+          "char_len": 52,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着回应，先处理最紧急的部分。先让情绪暂时停开，让流程暂时重置。先处理最紧急的部分，再处理最不重要的",
+          "word_repetition": 0.24
+        },
+        {
+          "char_bigram_repetition": 0.05357142857142857,
+          "char_len": 57,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情做完。先维持基本状态，让一部分事情暂时停下来，不强迫自己立刻回到正常节奏。先做一件事，不拖到今天结束",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.057692307692307696,
+          "char_len": 54,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温柔一点。先做最舒服的部分，让节奏更容易接受。如果节奏变慢，也保持稳定，让过程更平和。 选择：节奏",
+          "word_repetition": 0.041666666666666664
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.5440139174461365,
+          "l2_norm": 1363.2501220703125,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.7253163456916809,
+          "l2_norm": 1089.4931640625,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6401196718215942,
+          "l2_norm": 1252.6170654296875,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7088062763214111,
+          "l2_norm": 955.9937133789062,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7036981582641602,
+          "l2_norm": 993.2014770507812,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6920778751373291,
+          "l2_norm": 1035.581298828125,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "今天本来计划很多，但临时变化让我有点失落。"
+    },
+    {
+      "category": "family",
+      "distinct_generation_ratio": 1.0,
+      "generations": [
+        {
+          "char_bigram_repetition": 0.044444444444444446,
+          "char_len": 47,
+          "emotion": [
+            0.85,
+            0.75
+          ],
+          "label": "开心兴奋",
+          "name": "high_valence_high_arousal",
+          "new_text": "先做的一项，让情绪先转，比马上做决定，再做一项，快一半赢，效率高很多。 这样做，心情自然会好。",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.0196078431372549,
+          "char_len": 52,
+          "emotion": [
+            -0.8,
+            0.75
+          ],
+          "label": "警觉紧张",
+          "name": "low_valence_high_arousal",
+          "new_text": "先别急着回应，先整理好当前的节奏。把情绪和事实分开，先处理最紧急的部分。先把事情写在一处，避免在其他地方",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.045454545454545456,
+          "char_len": 45,
+          "emotion": [
+            -0.75,
+            -0.7
+          ],
+          "label": "低落缓慢",
+          "name": "low_valence_low_arousal",
+          "new_text": "先不急着把事情拆成几块。先把最简单的部分先做完，不把所有事情都压到今天。先稳住，再回头。把",
+          "word_repetition": 0.0
+        },
+        {
+          "char_bigram_repetition": 0.12727272727272726,
+          "char_len": 56,
+          "emotion": [
+            0.75,
+            -0.65
+          ],
+          "label": "平静温和",
+          "name": "high_valence_low_arousal",
+          "new_text": "可以安排得温柔一点。先让节奏稳定，再逐步调整节奏。稳定感更容易维持，也更容易处理。稳定期可以做些小动作，让过程更",
+          "word_repetition": 0.11538461538461539
+        }
+      ],
+      "pairwise_logits": [
+        {
+          "cosine_similarity": 0.626298189163208,
+          "l2_norm": 1121.1793212890625,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_high_arousal"
+        },
+        {
+          "cosine_similarity": 0.8343222141265869,
+          "l2_norm": 762.1467895507812,
+          "left": "high_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6139699220657349,
+          "l2_norm": 1111.1978759765625,
+          "left": "high_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6971206068992615,
+          "l2_norm": 967.9061889648438,
+          "left": "low_valence_high_arousal",
+          "right": "low_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.7232665419578552,
+          "l2_norm": 872.6720581054688,
+          "left": "low_valence_high_arousal",
+          "right": "high_valence_low_arousal"
+        },
+        {
+          "cosine_similarity": 0.6298802495002747,
+          "l2_norm": 1036.4534912109375,
+          "left": "low_valence_low_arousal",
+          "right": "high_valence_low_arousal"
+        }
+      ],
+      "prompt": "我想给家人表达感谢，但不想说得太夸张。"
+    }
+  ],
+  "prompts": "C:\\Users\\lingxiaolu\\emotional-dynamics-llm\\data\\phase15_validation_prompts.jsonl",
+  "rank": 2,
+  "replaced_count": 48,
+  "summary": {
+    "avg_char_bigram_repetition": 0.11559767130935056,
+    "avg_distinct_generation_ratio_per_prompt": 1.0,
+    "avg_generation_char_len": 51.604166666666664,
+    "avg_pairwise_cosine_similarity": 0.6913497832914194,
+    "avg_pairwise_l2_norm": 1005.0888934665256,
+    "avg_word_repetition": 0.08983774113622793,
+    "max_pairwise_l2_norm": 1450.47998046875,
+    "min_pairwise_l2_norm": 673.6517333984375
+  }
+}

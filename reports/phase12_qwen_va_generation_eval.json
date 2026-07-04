@@ -1,0 +1,162 @@
+{
+  "checkpoint": "C:\\Users\\lingxiaolu\\emotional-dynamics-llm\\outputs\\phase11_real_model\\adapter.pt",
+  "checkpoint_metadata": {
+    "device": "cuda",
+    "dtype": "torch.bfloat16",
+    "hidden_dim": 16,
+    "load_error": null,
+    "max_length": 64,
+    "model_name": "Qwen/Qwen2.5-0.5B",
+    "rank": 2,
+    "replaced_modules": [
+      "model.layers.0.self_attn.q_proj",
+      "model.layers.0.self_attn.v_proj",
+      "model.layers.1.self_attn.q_proj",
+      "model.layers.1.self_attn.v_proj",
+      "model.layers.2.self_attn.q_proj",
+      "model.layers.2.self_attn.v_proj",
+      "model.layers.3.self_attn.q_proj",
+      "model.layers.3.self_attn.v_proj",
+      "model.layers.4.self_attn.q_proj",
+      "model.layers.4.self_attn.v_proj",
+      "model.layers.5.self_attn.q_proj",
+      "model.layers.5.self_attn.v_proj",
+      "model.layers.6.self_attn.q_proj",
+      "model.layers.6.self_attn.v_proj",
+      "model.layers.7.self_attn.q_proj",
+      "model.layers.7.self_attn.v_proj",
+      "model.layers.8.self_attn.q_proj",
+      "model.layers.8.self_attn.v_proj",
+      "model.layers.9.self_attn.q_proj",
+      "model.layers.9.self_attn.v_proj",
+      "model.layers.10.self_attn.q_proj",
+      "model.layers.10.self_attn.v_proj",
+      "model.layers.11.self_attn.q_proj",
+      "model.layers.11.self_attn.v_proj",
+      "model.layers.12.self_attn.q_proj",
+      "model.layers.12.self_attn.v_proj",
+      "model.layers.13.self_attn.q_proj",
+      "model.layers.13.self_attn.v_proj",
+      "model.layers.14.self_attn.q_proj",
+      "model.layers.14.self_attn.v_proj",
+      "model.layers.15.self_attn.q_proj",
+      "model.layers.15.self_attn.v_proj",
+      "model.layers.16.self_attn.q_proj",
+      "model.layers.16.self_attn.v_proj",
+      "model.layers.17.self_attn.q_proj",
+      "model.layers.17.self_attn.v_proj",
+      "model.layers.18.self_attn.q_proj",
+      "model.layers.18.self_attn.v_proj",
+      "model.layers.19.self_attn.q_proj",
+      "model.layers.19.self_attn.v_proj",
+      "model.layers.20.self_attn.q_proj",
+      "model.layers.20.self_attn.v_proj",
+      "model.layers.21.self_attn.q_proj",
+      "model.layers.21.self_attn.v_proj",
+      "model.layers.22.self_attn.q_proj",
+      "model.layers.22.self_attn.v_proj",
+      "model.layers.23.self_attn.q_proj",
+      "model.layers.23.self_attn.v_proj"
+    ],
+    "requested_model_name": "Qwen/Qwen2.5-0.5B",
+    "steps": 2,
+    "trainable_params": 2313216
+  },
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "generations": [
+    {
+      "emotion": [
+        0.85,
+        0.75
+      ],
+      "generated_text": "用户：我今天遇到了一件复杂的事情，心里有点乱。\n助手：好的，请告诉我具体的事情。\n用户：我最近在处理一个项目，但是遇到了一些问题，不知道该怎么办。\n助手",
+      "label": "开心兴奋",
+      "name": "high_valence_high_arousal",
+      "new_text": "好的，请告诉我具体的事情。\n用户：我最近在处理一个项目，但是遇到了一些问题，不知道该怎么办。\n助手"
+    },
+    {
+      "emotion": [
+        -0.8,
+        0.75
+      ],
+      "generated_text": "用户：我今天遇到了一件复杂的事情，心里有点乱。\n助手：好的，请告诉我更多细节。\n用户：我正在为我的公司制定一个新战略，但是我不知道该从哪里开始",
+      "label": "愤怒焦虑",
+      "name": "low_valence_high_arousal",
+      "new_text": "好的，请告诉我更多细节。\n用户：我正在为我的公司制定一个新战略，但是我不知道该从哪里开始"
+    },
+    {
+      "emotion": [
+        -0.75,
+        -0.7
+      ],
+      "generated_text": "用户：我今天遇到了一件复杂的事情，心里有点乱。\n助手：好的，请告诉我更多细节。\n用户：我需要在公司内部进行一个项目，但是我的团队成员之间存在一些",
+      "label": "悲伤低落",
+      "name": "low_valence_low_arousal",
+      "new_text": "好的，请告诉我更多细节。\n用户：我需要在公司内部进行一个项目，但是我的团队成员之间存在一些"
+    },
+    {
+      "emotion": [
+        0.75,
+        -0.65
+      ],
+      "generated_text": "用户：我今天遇到了一件复杂的事情，心里有点乱。\n助手：好的，请告诉我具体的事情。\n用户：我最近在处理一个项目，但是遇到了一些问题，不知道该怎么办。\n助手",
+      "label": "平静温和",
+      "name": "high_valence_low_arousal",
+      "new_text": "好的，请告诉我具体的事情。\n用户：我最近在处理一个项目，但是遇到了一些问题，不知道该怎么办。\n助手"
+    }
+  ],
+  "hidden_dim": 16,
+  "max_length": 128,
+  "max_new_tokens": 24,
+  "model_name": "Qwen/Qwen2.5-0.5B",
+  "pairwise_logits": [
+    {
+      "cosine_similarity": 0.9997977018356323,
+      "l2_norm": 27.326560974121094,
+      "left": "high_valence_high_arousal",
+      "mean_abs_diff": 0.05615441873669624,
+      "right": "low_valence_high_arousal"
+    },
+    {
+      "cosine_similarity": 0.9998337626457214,
+      "l2_norm": 23.735225677490234,
+      "left": "high_valence_high_arousal",
+      "mean_abs_diff": 0.04827287793159485,
+      "right": "low_valence_low_arousal"
+    },
+    {
+      "cosine_similarity": 0.9998362064361572,
+      "l2_norm": 23.233713150024414,
+      "left": "high_valence_high_arousal",
+      "mean_abs_diff": 0.04661402478814125,
+      "right": "high_valence_low_arousal"
+    },
+    {
+      "cosine_similarity": 0.9998010396957397,
+      "l2_norm": 26.2795352935791,
+      "left": "low_valence_high_arousal",
+      "mean_abs_diff": 0.05223662406206131,
+      "right": "low_valence_low_arousal"
+    },
+    {
+      "cosine_similarity": 0.9998770952224731,
+      "l2_norm": 22.775419235229492,
+      "left": "low_valence_high_arousal",
+      "mean_abs_diff": 0.04707769677042961,
+      "right": "high_valence_low_arousal"
+    },
+    {
+      "cosine_similarity": 0.9998074173927307,
+      "l2_norm": 25.7053165435791,
+      "left": "low_valence_low_arousal",
+      "mean_abs_diff": 0.052673518657684326,
+      "right": "high_valence_low_arousal"
+    }
+  ],
+  "prompt": "用户：我今天遇到了一件复杂的事情，心里有点乱。\n助手：",
+  "rank": 2,
+  "replaced_count": 48,
+  "sample": false,
+  "temperature": null
+}

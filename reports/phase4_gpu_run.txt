@@ -1,0 +1,23 @@
+Phase 4 GPU Experiment
+
+Environment
+- torch: 2.7.0+cu128
+- cuda_available: True
+- gpu: NVIDIA GeForce RTX 5070 Laptop GPU
+
+Validation
+- command: python -m pytest
+- result: 28 passed in 6.99s
+
+Experiment
+- command: python scripts\phase4_text_demo.py --device cuda --steps 300 --lr 0.002 --temperature 0.0
+- device: cuda
+- steps: 300
+- initial_loss: 4.630265
+- final_loss: 0.047897
+
+Generated Outputs
+- positive_high: 用户：今天发生了一件事。 助手：太好了！这很值得开心，继续保持这股劲头！
+- negative_high: 用户：今天发生了一件事。 助手：这确实让人着急，先把最麻烦的地方拆开处理。
+- negative_low: 用户：今天发生了一件事。 助手：听起来有些低落，先让自己缓一缓也没关系。
+- positive_low: 用户：今天发生了一件事。 助手：没关系，慢慢来，保持平静就已经很好了。
